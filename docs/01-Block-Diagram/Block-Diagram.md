@@ -12,4 +12,4 @@ A block diagram defines the system architecture of a circuit by mapping signal a
 
 ## Block Diagram 
 
-![Block Diagram](GaryHofflandBlockDiagram4.drawio.png)
+![Block Diagram](GaryHofflandBlockDiagram5.drawio.png)
