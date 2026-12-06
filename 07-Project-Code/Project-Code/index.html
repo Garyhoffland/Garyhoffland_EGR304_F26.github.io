@@ -29,7 +29,7 @@
 
     
       
-        <title>include "mcc_generated_files/system/system.h" - EGR 304 Gary Hoffland Data Sheet</title>
+        <title>Project Code - EGR 304 Gary Hoffland Data Sheet</title>
       
     
     
@@ -82,11 +82,6 @@
     <label class="md-overlay" for="__drawer"></label>
     <div data-md-component="skip">
       
-        
-        <a href="#include-mcc_generated_filessystemsystemh" class="md-skip">
-          Skip to content
-        </a>
-      
     </div>
     <div data-md-component="announce">
       
@@ -118,7 +113,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              include "mcc_generated_files/system/system.h"
+              Project Code
             
           </span>
         </div>
@@ -775,14 +770,12 @@
       <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
-        
-      
       
       <a href="./" class="md-nav__link md-nav__link--active">
         
   
   <span class="md-ellipsis">
-    include "mcc_generated_files/system/system.h"
+    Project Code
   </span>
   
 
@@ -865,8 +858,6 @@
   
   
   
-    
-  
   
 </nav>
                   </div>
@@ -889,181 +880,9 @@
   
 
 
-<h1 id="include-mcc_generated_filessystemsystemh">include "mcc_generated_files/system/system.h"</h1>
-<h1 id="include">include <stdint.h></h1>
-<h1 id="include_1">include <stdbool.h></h1>
-<h1 id="include_2">include <stddef.h></h1>
-<p>/<em> ==========================================
- * CONFIGURATION CONSTANTS
- * ========================================== </em>/</p>
-<h1 id="define-sensor_adc_channel-adc_channel_ana0">define SENSOR_ADC_CHANNEL       ADC_CHANNEL_ANA0</h1>
-<h1 id="define-distance_min_threshold-1u">define DISTANCE_MIN_THRESHOLD   1U</h1>
-<h1 id="define-distance_max_threshold-80u">define DISTANCE_MAX_THRESHOLD   80U</h1>
-<h1 id="define-debug_button_active_low-1u">define DEBUG_BUTTON_ACTIVE_LOW  1U</h1>
-<p>/<em> 5-second cooldown for sensor triggers (100 loops x 50 ms = 5000 ms) </em>/</p>
-<h1 id="define-sensor_cooldown_ticks-100u">define SENSOR_COOLDOWN_TICKS    100U</h1>
-<p>/<em> ==========================================
- * FUNCTION DECLARATIONS
- * ========================================== </em>/
-static uint16_t ReadSensor(void);
-static bool DebugButtonPressed(void);
-static void SendSerialMessage(const char *message);
-static void BuzzerStart(void);
-static void BuzzerStop(void);
-static void SoundBuzzer(void);
-static void SetYesOutputs(void);
-static void SetNoOutputs(void);</p>
-<p>/<em> ==========================================
- * SENSOR &amp; BUTTON INPUTS
- * ========================================== </em>/
-static uint16_t ReadSensor(void)
-{
-    return (uint16_t)ADC_ChannelSelectAndConvert(SENSOR_ADC_CHANNEL);
-}</p>
-<p>static bool DebugButtonPressed(void)
-{</p>
-<h1 id="if-debug_button_active_low-1u">if (DEBUG_BUTTON_ACTIVE_LOW == 1U)</h1>
-<pre><code>return (PORTDbits.RD1 == 0U);
-</code></pre>
-<h1 id="else">else</h1>
-<pre><code>return (PORTDbits.RD1 == 1U);
-</code></pre>
-<h1 id="endif">endif</h1>
-<p>}</p>
-<p>/<em> ==========================================
- * UART1 SERIAL OUTPUT
- * ========================================== </em>/
-static void SendSerialMessage(const char <em>message)
-{
-    if (message != NULL)
-    {
-        while (</em>message != '\0')
-        {
-            while (!UART1_IsTxReady())
-            {
-                ;
-            }
-            UART1_Write((uint8_t)*message);
-            message++;
-        }
-    }
-}</p>
-<p>/<em> ==========================================
- * BUZZER CONTROL (MCC MELODY PWM2_16BIT)
- * ========================================== </em>/
-static void BuzzerStart(void)
-{
-    uint16_t period = (uint16_t)(((uint16_t)PWM2PRH &lt;&lt; 8U) | (uint16_t)PWM2PRL);
-    uint16_t halfPeriod = (uint16_t)(period / 2U);</p>
-<pre><code>PWM2_16BIT_SetSlice1Output1DutyCycleRegister(halfPeriod);
-PWM2_16BIT_LoadBufferRegisters();
-</code></pre>
-<p>}</p>
-<p>static void BuzzerStop(void)
-{
-    PWM2_16BIT_SetSlice1Output1DutyCycleRegister(0U);
-    PWM2_16BIT_LoadBufferRegisters();
-}</p>
-<p>static void SoundBuzzer(void)
-{
-    BuzzerStart();
-    __delay_ms(500);
-    BuzzerStop();
-}</p>
-<p>/<em> ==========================================
- * YES / NO OUTPUT STATES
- * ========================================== </em>/
-static void SetYesOutputs(void)
-{
-    LATDbits.LATD2 = 1U;
-    LATDbits.LATD0 = 1U;
-    SendSerialMessage("YES\r\n");
-    SoundBuzzer();
-}</p>
-<p>static void SetNoOutputs(void)
-{
-    LATDbits.LATD2 = 0U;
-    LATDbits.LATD0 = 0U;
-    BuzzerStop();
-    SendSerialMessage("NO\r\n");
-}</p>
-<p>/<em> ==========================================
- * MAIN APPLICATION LOOP
- * ========================================== </em>/
-int main(void)
-{
-    SYSTEM_Initialize();</p>
-<pre><code>/* Configure RA0 / ANA0 as Analog Input */
-TRISAbits.TRISA0 = 1U;
-ANSELAbits.ANSELA0 = 1U;
+  <h1>Project Code</h1>
 
-/* Configure RD1 as Digital Input with Weak Pull-Up */
-TRISDbits.TRISD1 = 1U;
-ANSELDbits.ANSELD1 = 0U;
-WPUDbits.WPUD1 = 1U;
-
-/* Configure RD0 (LED) and RD2 (Ribbon Output) as Digital Outputs starting LOW */
-TRISDbits.TRISD0 = 0U;
-ANSELDbits.ANSELD0 = 0U;
-LATDbits.LATD0 = 0U;
-
-TRISDbits.TRISD2 = 0U;
-ANSELDbits.ANSELD2 = 0U;
-LATDbits.LATD2 = 0U;
-
-BuzzerStop();
-
-bool previousState = false;
-uint16_t sensorCooldown = 0U;
-
-for (;;)
-{
-    uint16_t sensorValue = ReadSensor();
-    bool yesDetected = false;
-    bool sensorTriggered = false;
-
-    if (sensorCooldown &gt; 0U)
-    {
-        sensorCooldown--;
-    }
-
-    if ((sensorValue &gt; DISTANCE_MIN_THRESHOLD) &amp;&amp;
-        (sensorValue &lt; DISTANCE_MAX_THRESHOLD) &amp;&amp;
-        (sensorCooldown == 0U))
-    {
-        yesDetected = true;
-        sensorTriggered = true;
-    }
-
-    if (DebugButtonPressed())
-    {
-        yesDetected = true;
-    }
-
-    if (yesDetected != previousState)
-    {
-        if (yesDetected)
-        {
-            if (sensorTriggered)
-            {
-                sensorCooldown = SENSOR_COOLDOWN_TICKS;
-            }
-            SetYesOutputs();
-        }
-        else
-        {
-            SetNoOutputs();
-        }
-
-        previousState = yesDetected;
-    }
-
-    __delay_ms(50);
-}
-
-return 0;
-</code></pre>
-<p>}</p>
+<p>Project-Code.c</p>
 
 
 
