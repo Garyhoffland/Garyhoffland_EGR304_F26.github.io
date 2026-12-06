@@ -36,6 +36,11 @@
          <changefreq>daily</changefreq>
     </url>
     <url>
+         <loc>https://embedded-systems-design.github.io/EGR304DataSheetTemplate/07-Hardware-V2.0/Hardware-2.0/</loc>
+         <lastmod>2026-12-06</lastmod>
+         <changefreq>daily</changefreq>
+    </url>
+    <url>
          <loc>https://embedded-systems-design.github.io/EGR304DataSheetTemplate/07-Project-Code/Project-Code/</loc>
          <lastmod>2026-12-06</lastmod>
          <changefreq>daily</changefreq>
