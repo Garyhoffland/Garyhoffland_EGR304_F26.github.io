@@ -13,9 +13,10 @@ as part of<br>
 for<br>
 <font size= "5"> Team 101 </font><br>
 
-**Submission: Month Day, 2026**
+**Submission: December 7, 2026**
 </center>
 
+</center>
 <img width="370" height="552" alt="image" src="https://github.com/user-attachments/assets/76671f02-1d97-4970-9385-294372453824" />
 </center>
 ## Introduction
