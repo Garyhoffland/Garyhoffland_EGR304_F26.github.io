@@ -8,11 +8,11 @@ title: Component Selection
 
 | Subsystem Category | Chosen Component | Manufacturer / Part Number | Unit Cost | Key Specification / Role |
 | :--- | :--- | :--- | :--- | :--- |
-| **5V Voltage Regulator** | 5V 1.5A Linear Regulator | STMicroelectronics L7805ABV-DG | $0.88 (On hand) | Steps down $9\text{V}$ input to regulated $5\text{V DC}$ (up to $1.5\text{A}$) |
-| **Microcontroller Platform** | PIC18F57Q43 Curiosity Nano | Microchip PIC18F57Q43 | Course Provided | Central processor with $12\text{-bit}$ ADC (`ADC1`), $8\text{-bit}$ DAC, and PWM |
+| **5V Voltage Regulator** | 5V 1.5A Linear Regulator | STMicroelectronics L7805ABV-DG | $0.88 (On hand) | Steps down 9V input to regulated 5V |
+| **Microcontroller Platform** | PIC18F57Q43 Curiosity Nano | Microchip PIC18F57Q43 | Course Provided | Central processor with 12-bit ADC, 8-bit DAC, and PWM |
 | **Motion / Pet Detection Sensor** | Reflective Optical Sensor | TT Electronics OPB732 | $4.61 | Enclosed IR LED & phototransistor for non-contact motion sensing |
-| **Signal Conditioning** | Quad General Purpose Op-Amp | Texas Instruments LM324N | $0.82 (On hand) | Non-inverting buffer/comparator scaling sensor output into `RA0` (`ADC1`) |
-| **Audio Alert Output** | Piezoelectric Transducer | Soberton Inc. PT-1407 | $1.72 | $5\text{V}$, $1\text{mA}$ buzzer producing $80\text{dB}$ audible alert via PWM |
+| **Signal Conditioning** | Quad General Purpose Op-Amp | Texas Instruments LM324N | $0.82 (On hand) | Non-inverting buffer/comparator scaling sensor output into RA0 |
+| **Audio Alert Output** | Piezoelectric Transducer | Soberton Inc. PT-1407 | $1.72 | 5V, 1mA buzzer producing 80dB audible alert via PWM |
 
 ---
 
