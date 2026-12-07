@@ -7,7 +7,7 @@ tags:
 ---
 
 ## Overview
-A comprehensive Power Budget was performed for the custom non-contact optical sensing and signal processing subsystem (Team 104) to evaluate total current requirements across all active devices and operational states. Operating from a 9V PP3 transistor battery supply connected through a J1 barrel jack connector, the power rail feeds an LM7805 linear voltage regulator (U1) to establish a stable +5V rail. The power budget verifies that peak current consumption remains within safe bounds for the LM7805 regulator, preserves sufficient headroom for the 0.5A inline fuse (F1), and guarantees reliable continuous power delivery to the PIC18F57Q43 microcontroller, op-amp signal conditioning circuitry, optical sensor, and alert indicators.
+A comprehensive Power Budget was performed for the custom non-contact optical sensing and signal processing subsystem (Team 101) to evaluate total current requirements across all active devices and operational states. Operating from a 9V PP3 transistor battery supply connected through a J1 barrel jack connector, the power rail feeds an LM7805 linear voltage regulator (U1) to establish a stable +5V rail. The power budget verifies that peak current consumption remains within safe bounds for the LM7805 regulator, preserves sufficient headroom for the 0.5A inline fuse (F1), and guarantees reliable continuous power delivery to the PIC18F57Q43 microcontroller, op-amp signal conditioning circuitry, optical sensor, and alert indicators.
 
 ## Pin Table
 
@@ -41,7 +41,7 @@ A comprehensive Power Budget was performed for the custom non-contact optical se
 | **+5V Rail** | **Total Current Required** | | | | | **93.0** | **mA** |
 | **Regulator (+5V)** | LM7805 Regulator Output | LM7805 | +7.0V - 35V | 1 | 1000.0 | 1000.0 | mA |
 | **Regulator (+5V)** | **Total Remaining Current** | | | | | **907.0** | **mA** |
-| **External Source** | 9V Alkaline Battery | 6LR61 / PP3 | 9V DC | 1 | 500.0 | 500.0 | mA |
+| **External Source** | 9V Wall Adapter | 6LR61 / PP3 | 9V DC | 1 | 500.0 | 500.0 | mA |
 | **External Source** | **Total Remaining Current** | | | | | **407.0** | **mA** |
 
 ## Conclusions
@@ -50,7 +50,7 @@ From the prepared Power Budget, the subsystem draws a nominal total current of 7
 
 Key findings from this analysis include:
 1. **Regulator Capacity & Thermal Safety:** The onboard LM7805 linear regulator provides up to 1000 mA (1A) of continuous current. Operating at 93.0 mA leaves 907.0 mA of remaining current capacity, ensuring the regulator runs cool without requiring forced air or bulky heatsinking.
-2. **Battery Life Expectancy:** Powered by a standard 9V alkaline battery (rated at ~550 mA capacity), the total system current requirement of 93.0 mA provides an expected continuous battery runtime of approximately 5.9 hours under full continuous operation.
+2. **Battery Life Expectancy:** Powered by a corded wall adapter, power is supplied as long as the connection is continued.
 3. **Fuse Protection Compatibility:** The input line's 0.5A (500 mA) fast-acting fuse (F1) operates at less than 20% of its blow rating during normal operation, eliminating thermal wear while offering rapid fault isolation during overcurrent conditions.
 
 ## Resources
