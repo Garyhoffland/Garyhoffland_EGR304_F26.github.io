@@ -605,6 +605,15 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#summary-of-chosen-components" class="md-nav__link">
+    <span class="md-ellipsis">
+      Summary of Chosen Components
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#1-5v-voltage-regulator-module" class="md-nav__link">
     <span class="md-ellipsis">
       1. 5V Voltage Regulator Module
@@ -1016,6 +1025,15 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#summary-of-chosen-components" class="md-nav__link">
+    <span class="md-ellipsis">
+      Summary of Chosen Components
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#1-5v-voltage-regulator-module" class="md-nav__link">
     <span class="md-ellipsis">
       1. 5V Voltage Regulator Module
@@ -1084,16 +1102,68 @@
 
 
 <h1 id="component-selection-interaction-audio-alert">Component Selection - Interaction &amp; Audio Alert</h1>
+<h2 id="summary-of-chosen-components">Summary of Chosen Components</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Subsystem Category</th>
+<th style="text-align: left;">Chosen Component</th>
+<th style="text-align: left;">Manufacturer / Part Number</th>
+<th style="text-align: left;">Unit Cost</th>
+<th style="text-align: left;">Key Specification / Role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>5V Voltage Regulator</strong></td>
+<td style="text-align: left;">5V 1.5A Linear Regulator</td>
+<td style="text-align: left;">STMicroelectronics L7805ABV-DG</td>
+<td style="text-align: left;">$0.88 (On hand)</td>
+<td style="text-align: left;">Steps down <span class="arithmatex">\(9\text{V}\)</span> input to regulated <span class="arithmatex">\(5\text{V DC}\)</span> (up to <span class="arithmatex">\(1.5\text{A}\)</span>)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Microcontroller Platform</strong></td>
+<td style="text-align: left;">PIC18F57Q43 Curiosity Nano</td>
+<td style="text-align: left;">Microchip PIC18F57Q43</td>
+<td style="text-align: left;">Course Provided</td>
+<td style="text-align: left;">Central processor with <span class="arithmatex">\(12\text{-bit}\)</span> ADC (<code>ADC1</code>), <span class="arithmatex">\(8\text{-bit}\)</span> DAC, and PWM</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Motion / Pet Detection Sensor</strong></td>
+<td style="text-align: left;">Reflective Optical Sensor</td>
+<td style="text-align: left;">TT Electronics OPB732</td>
+<td style="text-align: left;">$4.61</td>
+<td style="text-align: left;">Enclosed IR LED &amp; phototransistor for non-contact motion sensing</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Signal Conditioning</strong></td>
+<td style="text-align: left;">Quad General Purpose Op-Amp</td>
+<td style="text-align: left;">Texas Instruments LM324N</td>
+<td style="text-align: left;">$0.82 (On hand)</td>
+<td style="text-align: left;">Non-inverting buffer/comparator scaling sensor output into <code>RA0</code> (<code>ADC1</code>)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Audio Alert Output</strong></td>
+<td style="text-align: left;">Piezoelectric Transducer</td>
+<td style="text-align: left;">Soberton Inc. PT-1407</td>
+<td style="text-align: left;">$1.72</td>
+<td style="text-align: left;"><span class="arithmatex">\(5\text{V}\)</span>, <span class="arithmatex">\(1\text{mA}\)</span> buzzer producing <span class="arithmatex">\(80\text{dB}\)</span> audible alert via PWM</td>
+</tr>
+</tbody>
+</table>
+<hr />
 <h2 id="1-5v-voltage-regulator-module">1. 5V Voltage Regulator Module</h2>
 <ol>
 <li>
 <p>L7805ABV-DG (STMicroelectronics 5V 1.5A Linear Regulator)</p>
 <p><img alt="" src="../image_2026-10-16_154301256.png" /></p>
-<ul>
-<li>$0.88 / each</li>
+</li>
+<li>
+<p>$0.88 / each</p>
+</li>
 <li><a href="https://www.st.com/content/ccc/resource/technical/document/datasheet/41/4f/b3/b0/12/d4/47/88/CD00000444.pdf">STMicroelectronics L7805ABV-DG Datasheet</a></li>
-<li><a href="https://www.digikey.com/en/products/detail/stmicroelectronics/L7805ABV-DG/3945936">DigiKey Product Page</a></li>
-</ul>
+<li>
+<p><a href="https://www.digikey.com/en/products/detail/stmicroelectronics/L7805ABV-DG/3945936">DigiKey Product Page</a></p>
 <table>
 <thead>
 <tr>
@@ -1120,10 +1190,12 @@
 <li>
 <p>LM2596S-5.0 (Texas Instruments Buck Switching Regulator)</p>
 <p><img alt="" src="../image_2026-10-16_154403980.png" /></p>
-<ul>
-<li>$2.50 / each</li>
-<li><a href="https://www.digikey.com/en/products/detail/texas-instruments/LM2596S-5-0-NOPB/363497">DigiKey Product Page</a></li>
-</ul>
+</li>
+<li>
+<p>$2.50 / each</p>
+</li>
+<li>
+<p><a href="https://www.digikey.com/en/products/detail/texas-instruments/LM2596S-5-0-NOPB/363497">DigiKey Product Page</a></p>
 <table>
 <thead>
 <tr>
@@ -1146,10 +1218,12 @@
 <li>
 <p>UA78M05CKCS (Texas Instruments 5V 500mA Linear Regulator)</p>
 <p><img alt="" src="../image_2026-10-16_154443095.png" /></p>
-<ul>
-<li>$0.72 / each</li>
-<li><a href="https://www.digikey.com/en/products/detail/texas-instruments/UA78M05CKCS/380721">DigiKey Product Page</a></li>
-</ul>
+</li>
+<li>
+<p>$0.72 / each</p>
+</li>
+<li>
+<p><a href="https://www.digikey.com/en/products/detail/texas-instruments/UA78M05CKCS/380721">DigiKey Product Page</a></p>
 <table>
 <thead>
 <tr>
@@ -1178,10 +1252,12 @@
 <li>
 <p>PIC18F57Q43 Curiosity Nano Board </p>
 <p><img alt="" src="../image_2026-10-16_154526549.png" /></p>
-<ul>
-<li>Pre-selected Course Requirement</li>
-<li><a href="https://ww1.microchip.com/downloads/aemDocuments/documents/MCU08/ProductDocuments/UserGuides/PIC18F57Q43-Curiosity-Nano-HW-UserGuide-DS40002186B.pdf">PIC18F57Q43 Hardware User Guide</a></li>
-</ul>
+</li>
+<li>
+<p>Pre-selected Course Requirement</p>
+</li>
+<li>
+<p><a href="https://ww1.microchip.com/downloads/aemDocuments/documents/MCU08/ProductDocuments/UserGuides/PIC18F57Q43-Curiosity-Nano-HW-UserGuide-DS40002186B.pdf">PIC18F57Q43 Hardware User Guide</a></p>
 <table>
 <thead>
 <tr>
@@ -1214,12 +1290,12 @@
 <li>
 <p>OPB732 Reflective Optical Sensor</p>
 <p><img alt="" src="../image_2026-10-28_160627492.png" /></p>
-<ul>
-<li>$4.61 / each</li>
+</li>
+<li>
+<p>$4.61 / each</p>
+</li>
 <li><a href="https://www.ttelectronics.com/TTElectronics/media/ProductFiles/Datasheet/OPB732.pdf">Datasheet</a></li>
 <li><a href="https://www.digikey.com/en/products/detail/tt-electronics-optek-technology/OPB732/1637069">DigiKey Product Page</a></li>
-</ul>
-</li>
 </ol>
 <table>
 <thead>
@@ -1251,10 +1327,12 @@
 <li>
 <p>Photoresistor / Light Dependent Resistor (LDR) </p>
 <p><img alt="" src="../image_2026-10-16_154652660.png" /></p>
-<ul>
-<li>$0.00 (Included in provided electronics kit, Item 18)</li>
-<li>Generic CdS Photoresistor</li>
-</ul>
+</li>
+<li>
+<p>$0.00 (Included in provided electronics kit, Item 18)</p>
+</li>
+<li>
+<p>Generic CdS Photoresistor</p>
 <table>
 <thead>
 <tr>
@@ -1277,10 +1355,12 @@
 <li>
 <p>Adafruit 4666 Mini Basic PIR Sensor (BS412 Element)</p>
 <p><img alt="" src="../image_2026-10-16_161518450.png" /></p>
-<ul>
-<li>$1.95 / each</li>
-<li><a href="https://www.digikey.com/en/products/detail/adafruit-industries-llc/4666/13175534">DigiKey Product Page</a></li>
-</ul>
+</li>
+<li>
+<p>$1.95 / each</p>
+</li>
+<li>
+<p><a href="https://www.digikey.com/en/products/detail/adafruit-industries-llc/4666/13175534">DigiKey Product Page</a></p>
 <table>
 <thead>
 <tr>
@@ -1309,11 +1389,13 @@
 <li>
 <p>LM324N Quad General Purpose Operational Amplifier </p>
 <p><img alt="" src="../image_2026-10-16_155206658.png" /></p>
-<ul>
-<li>$0.82 / each</li>
+</li>
+<li>
+<p>$0.82 / each</p>
+</li>
 <li><a href="https://www.ti.com/lit/ds/symlink/lm224.pdf">TI LM324N Datasheet</a></li>
-<li><a href="https://www.digikey.com/en/products/detail/texas-instruments/LM324N/277627">DigiKey Product Page</a></li>
-</ul>
+<li>
+<p><a href="https://www.digikey.com/en/products/detail/texas-instruments/LM324N/277627">DigiKey Product Page</a></p>
 <table>
 <thead>
 <tr>
@@ -1340,10 +1422,12 @@
 <li>
 <p>LMC6484IN/NOPB (Texas Instruments CMOS Quad Rail-to-Rail Op-Amp)</p>
 <p><img alt="" src="../image_2026-10-16_155250124.png" /></p>
-<ul>
-<li>$2.35 / each</li>
-<li><a href="https://www.digikey.com/en/products/detail/texas-instruments/LMC6484IN-NOPB/164521">DigiKey Product Page</a></li>
-</ul>
+</li>
+<li>
+<p>$2.35 / each</p>
+</li>
+<li>
+<p><a href="https://www.digikey.com/en/products/detail/texas-instruments/LMC6484IN-NOPB/164521">DigiKey Product Page</a></p>
 <table>
 <thead>
 <tr>
@@ -1370,10 +1454,12 @@
 <li>
 <p>MCP6004-E/P (Microchip Low-Power Quad Op-Amp)</p>
 <p><img alt="" src="../image_2026-10-16_155332451.png" /></p>
-<ul>
-<li>$0.98 / each</li>
-<li><a href="https://www.digikey.com/en/products/detail/microchip-technology/MCP6004-E-P/683200?s=N4IgTCBcDaILIGEAKA2ADGgLAWgKIHokQBdAXyA">DigiKey Product Page</a></li>
-</ul>
+</li>
+<li>
+<p>$0.98 / each</p>
+</li>
+<li>
+<p><a href="https://www.digikey.com/en/products/detail/microchip-technology/MCP6004-E-P/683200?s=N4IgTCBcDaILIGEAKA2ADGgLAWgKIHokQBdAXyA">DigiKey Product Page</a></p>
 <table>
 <thead>
 <tr>
@@ -1402,10 +1488,12 @@
 <li>
 <p>Soberton Inc. PT-1407 Piezoelectric Transducer</p>
 <p><img alt="" src="../image_2026-10-16_155422374.png" /></p>
-<ul>
-<li>$1.72 / each</li>
-<li><a href="https://www.digikey.com/en/products/detail/soberton-inc/PT-1407/1245311">DigiKey Product Page</a></li>
-</ul>
+</li>
+<li>
+<p>$1.72 / each</p>
+</li>
+<li>
+<p><a href="https://www.digikey.com/en/products/detail/soberton-inc/PT-1407/1245311">DigiKey Product Page</a></p>
 <table>
 <thead>
 <tr>
@@ -1432,10 +1520,12 @@
 <li>
 <p>8-Ohm Dynamic Speaker + PN2222A NPN Driver Stage </p>
 <p><img alt="" src="../image_2026-10-16_155500440.png" /></p>
-<ul>
-<li>$0.00 (On hand component &amp; Kit NPN Transistor, Item 10)</li>
-<li><a href="https://www.digikey.com/en/products/detail/soberton-inc/SP-2306-1/9924408?gclsrc=aw.ds&amp;gad_source=1&amp;gad_campaignid=20243136172&amp;gclid=Cj0KCQjwlsfWBhD4ARIsACL7p1ENwKsd_tyDLq9xjOjxE6ERBCEwBc_mazVRd1xyyfeqkCz6S3x8tx4aAgGCEALw_wcB">DigiKey Product Page</a></li>
-</ul>
+</li>
+<li>
+<p>$0.00 (On hand component &amp; Kit NPN Transistor, Item 10)</p>
+</li>
+<li>
+<p><a href="https://www.digikey.com/en/products/detail/soberton-inc/SP-2306-1/9924408?gclsrc=aw.ds&amp;gad_source=1&amp;gad_campaignid=20243136172&amp;gclid=Cj0KCQjwlsfWBhD4ARIsACL7p1ENwKsd_tyDLq9xjOjxE6ERBCEwBc_mazVRd1xyyfeqkCz6S3x8tx4aAgGCEALw_wcB">DigiKey Product Page</a></p>
 <table>
 <thead>
 <tr>
@@ -1458,10 +1548,12 @@
 <li>
 <p>TDK PS1240P02BT (Piezoelectric Audio Indicator)</p>
 <p><img alt="" src="../image_2026-10-16_155543352.png" /></p>
-<ul>
-<li>$0.73 / each</li>
-<li><a href="https://www.digikey.com/en/products/detail/tdk/PS1240P02BT/935924">DigiKey Product Page</a></li>
-</ul>
+</li>
+<li>
+<p>$0.73 / each</p>
+</li>
+<li>
+<p><a href="https://www.digikey.com/en/products/detail/tdk/PS1240P02BT/935924">DigiKey Product Page</a></p>
 <table>
 <thead>
 <tr>
