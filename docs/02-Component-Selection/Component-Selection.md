@@ -4,15 +4,27 @@ title: Component Selection
 
 # Component Selection - Interaction & Audio Alert
 
+## Summary of Chosen Components
+
+| Subsystem Category | Chosen Component | Manufacturer / Part Number | Unit Cost | Key Specification / Role |
+| :--- | :--- | :--- | :--- | :--- |
+| **5V Voltage Regulator** | 5V 1.5A Linear Regulator | STMicroelectronics L7805ABV-DG | $0.88 (On hand) | Steps down $9\text{V}$ input to regulated $5\text{V DC}$ (up to $1.5\text{A}$) |
+| **Microcontroller Platform** | PIC18F57Q43 Curiosity Nano | Microchip PIC18F57Q43 | Course Provided | Central processor with $12\text{-bit}$ ADC (`ADC1`), $8\text{-bit}$ DAC, and PWM |
+| **Motion / Pet Detection Sensor** | Reflective Optical Sensor | TT Electronics OPB732 | $4.61 | Enclosed IR LED & phototransistor for non-contact motion sensing |
+| **Signal Conditioning** | Quad General Purpose Op-Amp | Texas Instruments LM324N | $0.82 (On hand) | Non-inverting buffer/comparator scaling sensor output into `RA0` (`ADC1`) |
+| **Audio Alert Output** | Piezoelectric Transducer | Soberton Inc. PT-1407 | $1.72 | $5\text{V}$, $1\text{mA}$ buzzer producing $80\text{dB}$ audible alert via PWM |
+
+---
+
 ## 1. 5V Voltage Regulator Module
 
 1. L7805ABV-DG (STMicroelectronics 5V 1.5A Linear Regulator)
    
     ![](image_2026-10-16_154301256.png)
 
-    * $0.88 / each
-    * [STMicroelectronics L7805ABV-DG Datasheet](https://www.st.com/content/ccc/resource/technical/document/datasheet/41/4f/b3/b0/12/d4/47/88/CD00000444.pdf)
-    * [DigiKey Product Page](https://www.digikey.com/en/products/detail/stmicroelectronics/L7805ABV-DG/3945936)
+- $0.88 / each
+- [STMicroelectronics L7805ABV-DG Datasheet](https://www.st.com/content/ccc/resource/technical/document/datasheet/41/4f/b3/b0/12/d4/47/88/CD00000444.pdf)
+- [DigiKey Product Page](https://www.digikey.com/en/products/detail/stmicroelectronics/L7805ABV-DG/3945936)
 
     | Pros | Cons |
     | --- | --- |
@@ -24,8 +36,8 @@ title: Component Selection
 
     ![](image_2026-10-16_154403980.png)
 
-    * $2.50 / each
-    * [DigiKey Product Page](https://www.digikey.com/en/products/detail/texas-instruments/LM2596S-5-0-NOPB/363497)
+- $2.50 / each
+- [DigiKey Product Page](https://www.digikey.com/en/products/detail/texas-instruments/LM2596S-5-0-NOPB/363497)
 
     | Pros | Cons |
     | --- | --- |
@@ -36,8 +48,8 @@ title: Component Selection
 
     ![](image_2026-10-16_154443095.png)
 
-    * $0.72 / each
-    * [DigiKey Product Page](https://www.digikey.com/en/products/detail/texas-instruments/UA78M05CKCS/380721)
+- $0.72 / each
+- [DigiKey Product Page](https://www.digikey.com/en/products/detail/texas-instruments/UA78M05CKCS/380721)
 
     | Pros | Cons |
     | --- | --- |
@@ -56,8 +68,8 @@ title: Component Selection
 
     ![](image_2026-10-16_154526549.png)
 
-    * Pre-selected Course Requirement
-    * [PIC18F57Q43 Hardware User Guide](https://ww1.microchip.com/downloads/aemDocuments/documents/MCU08/ProductDocuments/UserGuides/PIC18F57Q43-Curiosity-Nano-HW-UserGuide-DS40002186B.pdf)
+- Pre-selected Course Requirement
+- [PIC18F57Q43 Hardware User Guide](https://ww1.microchip.com/downloads/aemDocuments/documents/MCU08/ProductDocuments/UserGuides/PIC18F57Q43-Curiosity-Nano-HW-UserGuide-DS40002186B.pdf)
 
     | Pros | Cons |
     | --- | --- |
@@ -78,9 +90,9 @@ title: Component Selection
 
     ![](image_2026-10-28_160627492.png)
 
-    * $4.61 / each
-    * [Datasheet](https://www.ttelectronics.com/TTElectronics/media/ProductFiles/Datasheet/OPB732.pdf)
-    * [DigiKey Product Page](https://www.digikey.com/en/products/detail/tt-electronics-optek-technology/OPB732/1637069)
+- $4.61 / each
+- [Datasheet](https://www.ttelectronics.com/TTElectronics/media/ProductFiles/Datasheet/OPB732.pdf)
+- [DigiKey Product Page](https://www.digikey.com/en/products/detail/tt-electronics-optek-technology/OPB732/1637069)
 
 | Pros | Cons |
 | --- | --- |
@@ -93,8 +105,8 @@ title: Component Selection
 
     ![](image_2026-10-16_154652660.png)
 
-    * $0.00 (Included in provided electronics kit, Item 18)
-    * Generic CdS Photoresistor
+- $0.00 (Included in provided electronics kit, Item 18)
+- Generic CdS Photoresistor
 
     | Pros | Cons |
     | --- | --- |
@@ -105,8 +117,8 @@ title: Component Selection
 
     ![](image_2026-10-16_161518450.png)
 
-    * $1.95 / each
-    * [DigiKey Product Page](https://www.digikey.com/en/products/detail/adafruit-industries-llc/4666/13175534)
+- $1.95 / each
+- [DigiKey Product Page](https://www.digikey.com/en/products/detail/adafruit-industries-llc/4666/13175534)
 
     | Pros | Cons |
     | --- | --- |
@@ -125,9 +137,9 @@ title: Component Selection
 
     ![](image_2026-10-16_155206658.png)
 
-    * $0.82 / each
-    * [TI LM324N Datasheet](https://www.ti.com/lit/ds/symlink/lm224.pdf)
-    * [DigiKey Product Page](https://www.digikey.com/en/products/detail/texas-instruments/LM324N/277627)
+- $0.82 / each
+- [TI LM324N Datasheet](https://www.ti.com/lit/ds/symlink/lm224.pdf)
+- [DigiKey Product Page](https://www.digikey.com/en/products/detail/texas-instruments/LM324N/277627)
 
     | Pros | Cons |
     | --- | --- |
@@ -139,8 +151,8 @@ title: Component Selection
 
     ![](image_2026-10-16_155250124.png)
 
-    * $2.35 / each
-    * [DigiKey Product Page](https://www.digikey.com/en/products/detail/texas-instruments/LMC6484IN-NOPB/164521)
+- $2.35 / each
+- [DigiKey Product Page](https://www.digikey.com/en/products/detail/texas-instruments/LMC6484IN-NOPB/164521)
 
     | Pros | Cons |
     | --- | --- |
@@ -152,8 +164,8 @@ title: Component Selection
 
     ![](image_2026-10-16_155332451.png)
 
-    * $0.98 / each
-    * [DigiKey Product Page](https://www.digikey.com/en/products/detail/microchip-technology/MCP6004-E-P/683200?s=N4IgTCBcDaILIGEAKA2ADGgLAWgKIHokQBdAXyA)
+- $0.98 / each
+- [DigiKey Product Page](https://www.digikey.com/en/products/detail/microchip-technology/MCP6004-E-P/683200?s=N4IgTCBcDaILIGEAKA2ADGgLAWgKIHokQBdAXyA)
 
     | Pros | Cons |
     | --- | --- |
@@ -172,8 +184,8 @@ title: Component Selection
 
     ![](image_2026-10-16_155422374.png)
 
-    * $1.72 / each
-    * [DigiKey Product Page](https://www.digikey.com/en/products/detail/soberton-inc/PT-1407/1245311)
+- $1.72 / each
+- [DigiKey Product Page](https://www.digikey.com/en/products/detail/soberton-inc/PT-1407/1245311)
 
     | Pros | Cons |
     | --- | --- |
@@ -185,8 +197,8 @@ title: Component Selection
 
     ![](image_2026-10-16_155500440.png)
 
-    * $0.00 (On hand component & Kit NPN Transistor, Item 10)
-    * [DigiKey Product Page](https://www.digikey.com/en/products/detail/soberton-inc/SP-2306-1/9924408?gclsrc=aw.ds&gad_source=1&gad_campaignid=20243136172&gclid=Cj0KCQjwlsfWBhD4ARIsACL7p1ENwKsd_tyDLq9xjOjxE6ERBCEwBc_mazVRd1xyyfeqkCz6S3x8tx4aAgGCEALw_wcB)
+- $0.00 (On hand component & Kit NPN Transistor, Item 10)
+- [DigiKey Product Page](https://www.digikey.com/en/products/detail/soberton-inc/SP-2306-1/9924408?gclsrc=aw.ds&gad_source=1&gad_campaignid=20243136172&gclid=Cj0KCQjwlsfWBhD4ARIsACL7p1ENwKsd_tyDLq9xjOjxE6ERBCEwBc_mazVRd1xyyfeqkCz6S3x8tx4aAgGCEALw_wcB)
 
     | Pros | Cons |
     | --- | --- |
@@ -197,8 +209,8 @@ title: Component Selection
 
     ![](image_2026-10-16_155543352.png)
 
-    * $0.73 / each
-    * [DigiKey Product Page](https://www.digikey.com/en/products/detail/tdk/PS1240P02BT/935924)
+- $0.73 / each
+- [DigiKey Product Page](https://www.digikey.com/en/products/detail/tdk/PS1240P02BT/935924)
 
     | Pros | Cons |
     | --- | --- |
