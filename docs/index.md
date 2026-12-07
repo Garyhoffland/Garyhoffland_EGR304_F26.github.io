@@ -16,9 +16,7 @@ for<br>
 **Submission: December 7, 2026**
 </center>
 
-</center>
-<img width="370" height="552" alt="image" src="https://github.com/user-attachments/assets/76671f02-1d97-4970-9385-294372453824" />
-</center>
+
 ## Introduction
 
 This datasheet serves as the comprehensive technical documentation for a non-contact optical sensing and signal-processing subsystem. It details the complete hardware architecture, schematic layouts, bill of materials, power budget calculations, and signal routing specifications required to build, test, and integrate this module within the broader team architecture.
