@@ -15,4 +15,4 @@ Functionally, the system continuously monitors target proximity using an OPB732 
 
 ## Resouces
 
-The schematic as a PDF download is available [*here*](FinalDesign.pdf), and the Zip folder of the project [*here*](EGR_304_Subsystem_Design.zip).
+The schematic as a PDF download is available [*here*](FinalDesign.pdf), and the Zip folder of the project [*here*](SubsystemDesignF.zip).
