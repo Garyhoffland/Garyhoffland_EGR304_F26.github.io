@@ -7,7 +7,7 @@ tags:
 ---
 
 ## Overview
-A comprehensive Power Budget was performed for the custom non-contact optical sensing and signal processing subsystem (Team 101) to evaluate total current requirements across all active devices and operational states. Operating from a 9V PP3 transistor battery supply connected through a J1 barrel jack connector, the power rail feeds an LM7805 linear voltage regulator (U1) to establish a stable +5V rail. The power budget verifies that peak current consumption remains within safe bounds for the LM7805 regulator, preserves sufficient headroom for the 0.5A inline fuse (F1), and guarantees reliable continuous power delivery to the PIC18F57Q43 microcontroller, op-amp signal conditioning circuitry, optical sensor, and alert indicators.
+A comprehensive Power Budget was performed for the custom non-contact optical sensing and signal processing subsystem (Team 101) to evaluate total current requirements across all active devices and operational states. Operating from a 9V PP3 transistor battery supply connected through a J1 barrel jack connector, the power rail feeds an LM7805 linear voltage regulator (U1) to establish a stable +5V rail. The power budget verifies that peak current consumption remains within safe bounds for the LM7805 regulator, preserves sufficient headroom for the 0.8A inline fuse (F1), and guarantees reliable continuous power delivery to the PIC18F57Q43 microcontroller, op-amp signal conditioning circuitry, optical sensor, and alert indicators.
 
 ## Pin Table
 
@@ -51,7 +51,9 @@ From the prepared Power Budget, the subsystem draws a nominal total current of 7
 Key findings from this analysis include:
 1. **Regulator Capacity & Thermal Safety:** The onboard LM7805 linear regulator provides up to 1000 mA (1A) of continuous current. Operating at 93.0 mA leaves 907.0 mA of remaining current capacity, ensuring the regulator runs cool without requiring forced air or bulky heatsinking.
 2. **Battery Life Expectancy:** Powered by a corded wall adapter, power is supplied as long as the connection is continued.
-3. **Fuse Protection Compatibility:** The input line's 0.5A (500 mA) fast-acting fuse (F1) operates at less than 20% of its blow rating during normal operation, eliminating thermal wear while offering rapid fault isolation during overcurrent conditions.
+3. **Fuse Protection Compatibility:** The input line's 0.8A (800 mA) fast-acting fuse (F1) operates at less than 20% of its blow rating during normal operation, eliminating thermal wear while offering rapid fault isolation during overcurrent conditions.
+
+After building the PCB board and powering it up, the power budget was extremely helpful in preventing any current or voltage issues. Because I verified the load limits ahead of time, my 0.8A fuse did not blow, the regulator did not overheat, and the board powered up cleanly with no shorting or power delivery issues.
 
 ## Resources
 
